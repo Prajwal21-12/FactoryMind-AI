@@ -1,0 +1,176 @@
+#usda 1.0
+(
+    upAxis = "Z"
+)
+
+def Xform "Factory"
+{
+    def Xform "ProductionLines"
+    {
+        def Xform "Line_A"
+        {
+            def Cube "CNC_01"
+            {
+                custom string factorymind:alert_level = "critical"
+                custom double factorymind:health_score = 80.75
+                custom string factorymind:status = "critical"
+                custom double factorymind:temperature = 77.83891495427879
+                custom double factorymind:vibration = 6.5
+                color3f[] primvars:displayColor = [(0.95, 0.12, 0.08)]
+                double size = 1.8
+                double3 xformOp:translate = (-8, 0.9, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cube "CNC_02"
+            {
+                custom string factorymind:alert_level = "running"
+                custom double factorymind:health_score = 98
+                custom string factorymind:status = "running"
+                custom double factorymind:temperature = 47.01179517306227
+                custom double factorymind:vibration = 1.2012550675315259
+                color3f[] primvars:displayColor = [(0.12, 0.72, 0.18)]
+                double size = 1.8
+                double3 xformOp:translate = (-4, 0.9, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cube "ROB_01"
+            {
+                custom string factorymind:alert_level = "running"
+                custom double factorymind:health_score = 98
+                custom string factorymind:status = "running"
+                custom double factorymind:temperature = 43.23990307711621
+                custom double factorymind:vibration = 1.5066364334233597
+                color3f[] primvars:displayColor = [(0.12, 0.72, 0.18)]
+                double size = 1.8
+                double3 xformOp:translate = (0, 0.9, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cube "CON_01"
+            {
+                custom string factorymind:alert_level = "running"
+                custom double factorymind:health_score = 98
+                custom string factorymind:status = "running"
+                custom double factorymind:temperature = 49.329763313251554
+                custom double factorymind:vibration = 1.2511897067656268
+                color3f[] primvars:displayColor = [(0.12, 0.72, 0.18)]
+                double size = 1.8
+                double3 xformOp:translate = (4, 0.9, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+        }
+
+        def Xform "Line_B"
+        {
+            def Cube "PRS_01"
+            {
+                custom string factorymind:alert_level = "running"
+                custom double factorymind:health_score = 98
+                custom string factorymind:status = "running"
+                custom double factorymind:temperature = 46.63195983152956
+                custom double factorymind:vibration = 1.3870715183770805
+                color3f[] primvars:displayColor = [(0.12, 0.72, 0.18)]
+                double size = 1.8
+                double3 xformOp:translate = (-8, 0.9, 7)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cube "WLD_01"
+            {
+                custom string factorymind:alert_level = "running"
+                custom double factorymind:health_score = 98
+                custom string factorymind:status = "running"
+                custom double factorymind:temperature = 46.75932167285881
+                custom double factorymind:vibration = 1.23032162471487
+                color3f[] primvars:displayColor = [(0.12, 0.72, 0.18)]
+                double size = 1.8
+                double3 xformOp:translate = (-4, 0.9, 7)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cube "ASM_01"
+            {
+                custom string factorymind:alert_level = "running"
+                custom double factorymind:health_score = 98
+                custom string factorymind:status = "running"
+                custom double factorymind:temperature = 49.411459484063705
+                custom double factorymind:vibration = 0.8526361644803594
+                color3f[] primvars:displayColor = [(0.12, 0.72, 0.18)]
+                double size = 1.8
+                double3 xformOp:translate = (0, 0.9, 7)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cube "CON_02"
+            {
+                custom string factorymind:alert_level = "running"
+                custom double factorymind:health_score = 98
+                custom string factorymind:status = "running"
+                custom double factorymind:temperature = 48.126260622138744
+                custom double factorymind:vibration = 1.0025024603836685
+                color3f[] primvars:displayColor = [(0.12, 0.72, 0.18)]
+                double size = 1.8
+                double3 xformOp:translate = (4, 0.9, 7)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+        }
+
+        def Xform "Line_C"
+        {
+            def Cube "PKG_01"
+            {
+                custom string factorymind:alert_level = "running"
+                custom double factorymind:health_score = 98
+                custom string factorymind:status = "running"
+                custom double factorymind:temperature = 49.46270673197668
+                custom double factorymind:vibration = 0.9963384837807603
+                color3f[] primvars:displayColor = [(0.12, 0.72, 0.18)]
+                double size = 1.8
+                double3 xformOp:translate = (-8, 0.9, 14)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cube "QC_01"
+            {
+                custom string factorymind:alert_level = "running"
+                custom double factorymind:health_score = 98
+                custom string factorymind:status = "running"
+                custom double factorymind:temperature = 51.00158554129061
+                custom double factorymind:vibration = 0.8959956069209577
+                color3f[] primvars:displayColor = [(0.12, 0.72, 0.18)]
+                double size = 1.8
+                double3 xformOp:translate = (-4, 0.9, 14)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cube "SRT_01"
+            {
+                custom string factorymind:alert_level = "running"
+                custom double factorymind:health_score = 98
+                custom string factorymind:status = "running"
+                custom double factorymind:temperature = 51.646367960497585
+                custom double factorymind:vibration = 0.7814833891556413
+                color3f[] primvars:displayColor = [(0.12, 0.72, 0.18)]
+                double size = 1.8
+                double3 xformOp:translate = (0, 0.9, 14)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Cube "INS_01"
+            {
+                custom string factorymind:alert_level = "running"
+                custom double factorymind:health_score = 98
+                custom string factorymind:status = "running"
+                custom double factorymind:temperature = 49.48167146976645
+                custom double factorymind:vibration = 1.2234999099356412
+                color3f[] primvars:displayColor = [(0.12, 0.72, 0.18)]
+                double size = 1.8
+                double3 xformOp:translate = (4, 0.9, 14)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+        }
+    }
+}
+

@@ -1,0 +1,17 @@
+services:
+  backend:
+    build: ./backend
+    env_file: .env
+    environment:
+      DATABASE_PATH: /app/data/factorymind.db
+      CORS_ORIGINS: http://localhost:5173
+    ports: ["8000:8000"]
+    volumes: ["factorymind_data:/app/data"]
+    restart: unless-stopped
+  frontend:
+    build: ./frontend
+    ports: ["5173:80"]
+    depends_on: [backend]
+    restart: unless-stopped
+volumes:
+  factorymind_data:

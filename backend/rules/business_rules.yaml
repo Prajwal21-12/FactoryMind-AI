@@ -1,0 +1,11 @@
+approval:
+  critical_probability: 0.72
+  critical_severity: critical
+  high_cost_usd: 1000
+  line_shutdown_requires_approval: true
+safety:
+  safety_risk_requires_human: true
+  never_bypass_interlocks: true
+operations:
+  prefer_derate_when_safe: true
+  spare_parts_must_be_approved: true

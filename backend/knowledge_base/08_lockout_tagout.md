@@ -1,0 +1,2 @@
+# Lockout and Tagout Standard
+Before servicing machinery, identify all energy sources including electrical, pneumatic, hydraulic, gravitational and stored mechanical energy. Notify affected personnel, shut down normally, isolate sources, apply personal locks and tags, release stored energy and verify zero-energy state. Only the person who applied a personal lock may remove it except under the formal site exception procedure.

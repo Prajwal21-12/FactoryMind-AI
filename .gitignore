@@ -1,0 +1,23 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.db
+*.sqlite*
+node_modules/
+frontend/dist/
+dist/
+.DS_Store
+Thumbs.db
+*.log
+
+# TypeScript build artifacts
+*.tsbuildinfo
+
+# Generated Vite configuration output
+frontend/vite.config.js
+frontend/vite.config.d.ts

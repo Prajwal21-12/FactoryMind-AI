@@ -1,0 +1,2 @@
+# CNC Spindle Bearing Maintenance
+Symptoms include rising vibration, elevated bearing temperature, tonal noise and spindle runout. Trend vibration against the machine baseline rather than relying on a single sample. Inspect lubrication delivery, bearing housing temperature and spindle play. If vibration exceeds the site alarm threshold, reduce load and schedule a controlled inspection. Do not touch rotating equipment. Isolate and lock out the machine before mechanical work. Record bearing hours and post-maintenance vibration.

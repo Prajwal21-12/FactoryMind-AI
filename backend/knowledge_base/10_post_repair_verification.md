@@ -1,0 +1,2 @@
+# Post-Repair Verification Checklist
+Confirm tools and personnel are clear, guards are restored and isolations are removed under the approved procedure. Run a supervised low-load cycle. Compare temperature, vibration, RPM, power, pressure and defect rate with baseline. Confirm quality disposition and downstream flow. Close the work order only after evidence is attached and the responsible operator accepts the return to service.

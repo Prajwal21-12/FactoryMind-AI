@@ -1,0 +1,28 @@
+flowchart TD
+    A["Factory Simulation Starts"] --> B["Sensor Telemetry Generated"]
+    B --> C["Monitoring Agent"]
+    C --> D{"Anomaly Detected?"}
+
+    D -->|No| B
+    D -->|Yes| E["Predictive Intelligence Agent"]
+
+    E --> F["Failure Probability and Remaining Useful Life"]
+    F --> G["Decision-Making Agent"]
+    G --> H["Evaluate Severity and Business Rules"]
+    H --> I{"Critical or High Risk?"}
+
+    I -->|Yes| J["Human Approval Required"]
+    I -->|No| K["Execution & Orchestration Agent"]
+
+    J --> L{"Operator Decision"}
+    L -->|Approve| K
+    L -->|Reject| M["Record Rejection in Memory"]
+
+    K --> N["Create Mock CMMS Work Order"]
+    N --> O["Coordinate Mock MES"]
+    O --> P["Trigger Mock Robot Controller"]
+    P --> Q["Record Workflow Outcome in SQLite"]
+
+    Q --> R["Update Dashboard and Digital Twin"]
+    M --> R
+    R --> S["Operator Views Result"]

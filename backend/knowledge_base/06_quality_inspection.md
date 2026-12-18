@@ -1,0 +1,2 @@
+# Vision Quality Inspection Troubleshooting
+A sudden defect-rate increase can be caused by lighting drift, dirty optics, camera movement, recipe mismatch, material variation or process instability. Preserve sample images and batch identifiers. Check lens cleanliness, illumination, calibration and inspection recipe version. Quarantine suspect product according to the quality plan until a verified inspection confirms disposition.

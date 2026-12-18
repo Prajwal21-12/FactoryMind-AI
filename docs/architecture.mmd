@@ -1,0 +1,80 @@
+
+flowchart TB
+    subgraph FACTORY["SMART FACTORY ENVIRONMENT"]
+        SIM["Factory Simulator"]
+        MACH["12 Simulated Machines"]
+        FAULT["Fault Injection Engine"]
+        SIM --> MACH
+        FAULT --> SIM
+    end
+
+    subgraph AGENTS["MULTI-AGENT INTELLIGENCE"]
+        BUS["Asynchronous Message Bus"]
+        MON["Agent 1: Monitoring"]
+        PRED["Agent 2: Predictive Intelligence"]
+        DEC["Agent 3: Decision Making"]
+        ORCH["Agent 4: Execution & Orchestration"]
+
+        BUS --> MON
+        MON --> PRED
+        PRED --> DEC
+        DEC --> ORCH
+    end
+
+    subgraph KNOWLEDGE["KNOWLEDGE AND MEMORY"]
+        RAG["Maintenance Knowledge Base"]
+        MEM[("SQLite Persistent Memory")]
+        RULES["Business Rules"]
+    end
+
+    subgraph CONTROL["HUMAN-IN-THE-LOOP"]
+        APPROVAL{"Approval Required?"}
+        HUMAN["Operator Approval Queue"]
+    end
+
+    subgraph INTEGRATION["SIMULATED INDUSTRIAL INTEGRATIONS"]
+        CMMS["Mock CMMS"]
+        MES["Mock MES"]
+        ROBOT["Mock Robot Controller"]
+    end
+
+    subgraph DIGITAL["DIGITAL TWIN AND USER INTERFACE"]
+        API["FastAPI Backend"]
+        WS["WebSocket"]
+        UI["React Dashboard"]
+        TWIN["React Three Fiber Digital Twin"]
+        USD["OpenUSD Export"]
+    end
+
+    MACH --> BUS
+    ORCH --> APPROVAL
+    RAG --> PRED
+    MEM <--> AGENTS
+    RULES --> DEC
+
+    APPROVAL -->|Yes| HUMAN
+    HUMAN -->|Approve| CMMS
+    HUMAN -->|Reject| MEM
+    APPROVAL -->|No| CMMS
+
+    CMMS --> MES
+    MES --> ROBOT
+    ROBOT --> MEM
+
+    BUS --> API
+    API --> WS
+    WS --> UI
+    UI --> TWIN
+    MACH --> USD
+
+    classDef factory fill:#dbeafe,stroke:#2563eb,color:#111827
+    classDef agent fill:#dcfce7,stroke:#16a34a,color:#111827
+    classDef knowledge fill:#fef3c7,stroke:#d97706,color:#111827
+    classDef control fill:#fee2e2,stroke:#dc2626,color:#111827
+    classDef digital fill:#ede9fe,stroke:#7c3aed,color:#111827
+
+    class SIM,MACH,FAULT factory
+    class BUS,MON,PRED,DEC,ORCH agent
+    class RAG,MEM,RULES knowledge
+    class APPROVAL,HUMAN control
+    class API,WS,UI,TWIN,USD digital

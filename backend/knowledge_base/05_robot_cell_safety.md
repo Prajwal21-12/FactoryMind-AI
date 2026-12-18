@@ -1,0 +1,2 @@
+# Industrial Robot Cell Safety
+Robot cells require guarded zones, interlocks and validated safety-rated stop functions. A person entering a safeguarded space requires the approved isolation and access procedure. Never bypass interlocks for production recovery. After maintenance, verify tool centre point, guarding, emergency stops and a controlled low-speed cycle before returning to automatic operation.

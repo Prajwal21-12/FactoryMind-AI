@@ -1,0 +1,7 @@
+import {Panel} from "../components/Panel";
+import type {Message} from "../types";
+const steps=["Detect","Predict","Decide","Orchestrate","Approve","Execute","Verify"];
+export function Workflow({messages}:{messages:Message[]}){
+ const active=messages.length?Math.min(6,Math.max(0,messages.length>8?6:Math.floor(messages.length/2))):0;
+ return <Panel title="INCIDENT WORKFLOW"><div className="space-y-3">{steps.map((s,i)=><div key={s} className="flex items-center gap-4"><div className={`flex h-9 w-9 items-center justify-center rounded-full border text-sm ${i<=active?"border-industrial-green bg-industrial-green/15 text-industrial-green":"border-industrial-border text-industrial-muted"}`}>{i+1}</div><div className="flex-1"><b className="text-sm">{s}</b><p className="text-xs text-industrial-muted">{["Sensor threshold or trend anomaly","Estimate failure probability and remaining useful life","Apply safety, cost and downtime rules","Coordinate approved connected-system actions","Critical actions wait for an operator","Mock CMMS, MES and robot-controller calls","Post-action verification is represented in workflow history"][i]}</p></div><span className="text-[10px] text-industrial-muted">{i<active?"COMPLETE":i===active?"ACTIVE":"PENDING"}</span></div>)}</div><p className="mt-5 text-xs text-industrial-muted">Workflow progress is an illustrative view of the event stream. Hardware verification is not simulated as a real machine signal.</p></Panel>
+}

@@ -1,0 +1,5 @@
+export type Machine = {machine_id:string;name:string;line:string;kind:string;x:number;z:number;temperature:number;vibration:number;rpm:number;power_kw:number;pressure_bar:number;throughput:number;defect_rate:number;health_score:number;status:string;fault:string|null};
+export type Agent = {name:string;status:string;reasoning_trace:string[]};
+export type Message = {message_id:string;correlation_id:string;sender:string;receiver:string;message_type:string;payload:Record<string,unknown>;timestamp:string};
+export type Approval = {approval_id:string;machine_id:string;machine_name:string;severity:string;action:{title:string;description:string;confidence:number;risk:string;estimated_cost_usd:number;downtime_minutes:number};recommendations:Array<{title:string;confidence:number;risk:string;estimated_cost_usd:number;downtime_minutes:number}>;failure_probability:number;rul_hours:number;retrieved_sources:Array<{id:string;title:string}>};
+export type Snapshot = {tick:number;machines:Machine[];agents:Agent[];pending_approvals:Approval[];messages:Message[];llm_mode:string;machine_count:number;lines:number};

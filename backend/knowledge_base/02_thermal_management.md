@@ -1,0 +1,2 @@
+# Machine Thermal Management SOP
+Sustained temperature above the machine-specific operating envelope can degrade lubricant and shorten component life. Verify coolant level, pump operation, filter condition, airflow and ambient temperature. Reduce machine load when thermal alarms persist. Escalate rapidly when temperature rises with smoke, smell or electrical symptoms. Verify stable temperature under a supervised low-load test after corrective work.

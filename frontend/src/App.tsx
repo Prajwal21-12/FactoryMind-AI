@@ -24,7 +24,29 @@ export default function App(){
  async function inject(id:string,fault:string){await act(()=>post("/faults/inject",{machine_id:id,fault_type:fault}),`${fault} injected on ${id}`);}
  async function demo(){await act(()=>post("/demo/start"),"Demo incident started: CNC-01 bearing wear.");}
  async function approval(id:string,approved:boolean){await act(()=>post(`/approvals/${id}/${approved?"approve":"reject"}`,{note:"Operator decision from FactoryMind dashboard"}),approved?"Action approved and executed.":"Action rejected and stored in agent memory.");}
- async function exportUsd(){try{const r=await fetch("/api/digital-twin/export");if(!r.ok)throw new Error("USD export failed");const blob=await r.blob();const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download="factorymind.usda";a.click();URL.revokeObjectURL(url);setNotice("USD stage exported.");}catch(e){setNotice(String(e));}}
+ async function exportUsd() {
+  try {
+    const base = import.meta.env.VITE_API_URL || "";
+    const response = await fetch(`${base}/api/digital-twin/export`);
+
+    if (!response.ok) {
+      throw new Error(`USD export failed: ${response.status}`);
+    }
+
+    const blob = await response.blob();
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+
+    link.href = url;
+    link.download = "factorymind.usda";
+    link.click();
+
+    URL.revokeObjectURL(url);
+    setNotice("USD stage exported.");
+  } catch (error) {
+    setNotice(String(error));
+  }
+}
  const machines=snapshot?.machines||[];
  let content;
  switch(page){

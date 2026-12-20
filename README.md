@@ -8,6 +8,21 @@ The system combines a Python/FastAPI backend, a deterministic factory simulator,
 
 It is designed as a conceptual and functional prototype for an intelligent smart factory using NVIDIA AI infrastructure and Omniverse integration concepts.
 
+
+## Live Deployment
+
+FactoryMind AI is deployed and publicly accessible:
+
+- **Live frontend:** https://factory-mind-ai-ten.vercel.app/
+- **Backend API:** https://factorymind-ai-1.onrender.com
+- **Interactive API documentation:** https://factorymind-ai-1.onrender.com/docs
+- **Backend health check:** https://factorymind-ai-1.onrender.com/api/health
+
+The React/Vite frontend is hosted on Vercel and the FastAPI backend is hosted on Render. The frontend uses the `VITE_API_URL` environment variable to connect to the backend.
+
+> **Demo note:** The deployed application uses simulated factory equipment and mock industrial integrations. The current LLM mode is offline unless an optional supported model provider is configured. The browser-based digital twin is not a live NVIDIA Omniverse connection.
+
+
 ---
 
 ## 1. Project Objective
